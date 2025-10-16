@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeoForge - Cinematic Digital Universe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body>
+  <div class="cursor"></div><!-- Navigation -->
+  <nav class="nav-container">
+   <div class="nav-content">
+    <div class="logo" id="site-title">
+     NeoForge
+    </div>
+    <ul class="nav-menu">
+     <li><a href="#" class="nav-item active" data-page="0">Home</a></li>
+     <li><a href="#" class="nav-item" data-page="1">Luxury</a></li>
+     <li><a href="#" class="nav-item" data-page="2">Creative</a></li>
+     <li><a href="#" class="nav-item" data-page="3">Tech</a></li>
+    </ul>
+   </div>
+  </nav><!-- Page Indicator -->
+  <div class="page-indicator">
+   <div class="indicator-dot active" data-page="0"></div>
+   <div class="indicator-dot" data-page="1"></div>
+   <div class="indicator-dot" data-page="2"></div>
+   <div class="indicator-dot" data-page="3"></div>
+  </div><!-- Main App Container -->
+  <div class="app-container"><!-- Hero Page -->
+   <div class="page hero-page active" id="page-0">
+    <div class="particles" id="particles-0"></div>
+    <div class="hero-content">
+     <h1 class="hero-title" id="site-title-hero">NeoForge</h1>
+     <p class="hero-subtitle" id="hero-tagline">Forging Digital Realities</p><button class="cta-button" onclick="navigateToPage(1)">Enter the Universe</button>
+    </div>
+   </div><!-- Luxury Page -->
+   <div class="page luxury-page" id="page-1">
+    <div class="particles" id="particles-1"></div>
+    <div class="luxury-content">
+     <div class="luxury-text">
+      <h2 id="luxury-title">Premium Experiences</h2>
+      <p>Crafted with meticulous attention to detail, our luxury experiences transcend the ordinary. Every element is designed to evoke emotion and create lasting impressions.</p>
+      <p>From golden accents to seamless interactions, we forge premium digital experiences that resonate with sophistication and elegance.</p>
+     </div>
+     <div class="luxury-visual"></div>
+    </div>
+   </div><!-- Creative Page -->
+   <div class="page creative-page" id="page-2">
+    <div class="particles" id="particles-2"></div>
+    <div class="creative-content">
+     <h2 id="creative-title">Infinite Imagination</h2>
+     <p style="font-size: 1.2rem; margin-bottom: 2rem; color: #555;">Where creativity meets technology, boundaries dissolve and possibilities become infinite.</p>
+     <div class="creative-grid">
+      <div class="creative-card">
+       <h3>Visual Design</h3>
+       <p>Stunning aesthetics that captivate and inspire</p>
+      </div>
+      <div class="creative-card">
+       <h3>Interactive Art</h3>
+       <p>Engaging experiences that respond to your touch</p>
+      </div>
+      <div class="creative-card">
+       <h3>Motion Graphics</h3>
+       <p>Fluid animations that bring ideas to life</p>
+      </div>
+     </div>
+    </div>
+   </div><!-- Tech Page -->
+   <div class="page tech-page" id="page-3">
+    <div class="particles" id="particles-3"></div>
+    <div class="tech-content">
+     <h2 id="tech-title">Future Technology</h2>
+     <p style="font-size: 1.2rem; margin-bottom: 2rem; color: rgba(255,255,255,0.8);">Pushing the boundaries of what's possible with cutting-edge technology and innovation.</p>
+     <div class="tech-grid">
+      <div class="tech-item">
+       <div class="tech-icon">
+        🤖
+       </div>
+       <h3>AI Integration</h3>
+       <p>Smart systems that adapt and learn from user behavior, providing personalized experiences through machine learning algorithms.</p>
+       <div class="tech-stats">
+        <div class="tech-stat"><span class="tech-stat-number">99.9%</span> <span class="tech-stat-label">Accuracy</span>
+        </div>
+        <div class="tech-stat"><span class="tech-stat-number">24/7</span> <span class="tech-stat-label">Active</span>
+        </div>
+       </div>
+      </div>
+      <div class="tech-item">
+       <div class="tech-icon">
+        ⚡
+       </div>
+       <h3>Real-time Processing</h3>
+       <p>Lightning-fast performance with sub-millisecond response times, ensuring seamless user interactions and instant feedback.</p>
+       <div class="tech-stats">
+        <div class="tech-stat"><span class="tech-stat-number">&lt;1ms</span> <span class="tech-stat-label">Response</span>
+        </div>
+        <div class="tech-stat"><span class="tech-stat-number">10M+</span> <span class="tech-stat-label">Ops/sec</span>
+        </div>
+       </div>
+      </div>
+      <div class="tech-item">
+       <div class="tech-icon">
+        📊
+       </div>
+       <h3>Advanced Analytics</h3>
+       <p>Deep insights and predictive capabilities powered by big data processing and sophisticated visualization tools.</p>
+       <div class="tech-stats">
+        <div class="tech-stat"><span class="tech-stat-number">1TB+</span> <span class="tech-stat-label">Data/day</span>
+        </div>
+        <div class="tech-stat"><span class="tech-stat-number">95%</span> <span class="tech-stat-label">Precision</span>
+        </div>
+       </div>
+      </div>
+      <div class="tech-item">
+       <div class="tech-icon">
+        🔒
+       </div>
+       <h3>Quantum Security</h3>
+       <p>Next-generation encryption protocols using quantum-resistant algorithms to protect data against future threats.</p>
+       <div class="tech-stats">
+        <div class="tech-stat"><span class="tech-stat-number">256-bit</span> <span class="tech-stat-label">Encryption</span>
+        </div>
+        <div class="tech-stat"><span class="tech-stat-number">Zero</span> <span class="tech-stat-label">Breaches</span>
+        </div>
+       </div>
+      </div>
+      <div class="tech-item">
+       <div class="tech-icon">
+        🌐
+       </div>
+       <h3>Edge Computing</h3>
+       <p>Distributed processing at the network edge, reducing latency and improving performance for global applications.</p>
+       <div class="tech-stats">
+        <div class="tech-stat"><span class="tech-stat-number">50+</span> <span class="tech-stat-label">Locations</span>
+        </div>
+        <div class="tech-stat"><span class="tech-stat-number">99.99%</span> <span class="tech-stat-label">Uptime</span>
+        </div>
+       </div>
+      </div>
+      <div class="tech-item">
+       <div class="tech-icon">
+        🚀
+       </div>
+       <h3>Neural Networks</h3>
+       <p>Deep learning architectures that mimic human cognition, enabling breakthrough innovations in pattern recognition.</p>
+       <div class="tech-stats">
+        <div class="tech-stat"><span class="tech-stat-number">1B+</span> <span class="tech-stat-label">Parameters</span>
+        </div>
+        <div class="tech-stat"><span class="tech-stat-number">98%</span> <span class="tech-stat-label">Accuracy</span>
+        </div>
+       </div>
+      </div>
+      <div class="tech-item">
+       <div class="tech-icon">
+        🔮
+       </div>
+       <h3>Blockchain Tech</h3>
+       <p>Decentralized systems ensuring transparency and immutability for secure digital transactions and smart contracts.</p>
+       <div class="tech-stats">
+        <div class="tech-stat"><span class="tech-stat-number">100K+</span> <span class="tech-stat-label">TPS</span>
+        </div>
+        <div class="tech-stat"><span class="tech-stat-number">0.001%</span> <span class="tech-stat-label">Energy</span>
+        </div>
+       </div>
+      </div>
+      <div class="tech-item">
+       <div class="tech-icon">
+        🎯
+       </div>
+       <h3>Precision Targeting</h3>
+       <p>Advanced algorithms for hyper-accurate content delivery and user experience optimization across all platforms.</p>
+       <div class="tech-stats">
+        <div class="tech-stat"><span class="tech-stat-number">99.8%</span> <span class="tech-stat-label">Hit Rate</span>
+        </div>
+        <div class="tech-stat"><span class="tech-stat-number">0.2s</span> <span class="tech-stat-label">Load Time</span>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div><!-- Footer -->
+  <footer class="footer">
+   <div class="footer-content">
+    <div class="footer-left"><span>© 2025 NeoForge. All rights reserved.</span> <span>Made by GlitchForge</span>
+    </div>
+    <div class="footer-right">
+     Forging the Future of Digital Experiences
+    </div>
+   </div>
+  </footer>
+   <script src="script.js"></script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98f6dce7a3e925b1',t:'MTc2MDYxMDQzOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
